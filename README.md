@@ -2,7 +2,7 @@
 
 > **High-performance, modern AI Dashboard with a focus on Glassmorphism and Premium User Experience.**
 
-![Aura AI Header](https://raw.githubusercontent.com/username/repo/main/public/header-banner.png) *<!-- Note: Replace with actual GitHub path after push -->*
+![Aura AI Header](https://raw.githubusercontent.com/ZahfuWae/aura-ai-dashboard/main/public/dashboard-preview.png)
 
 ## 🌟 Overview
 
@@ -31,9 +31,9 @@ Aura AI is a professional dashboard concept designed to showcase modern web deve
 
 ## 📸 visual Impressions
 
-| Sidebar & Navigation | Statistics & Analytics |
+| Dashboard Overview | Interactive Modal |
 | :--- | :--- |
-| ![Sidebar](https://raw.githubusercontent.com/username/repo/main/public/screenshot-1.png) | ![Stats](https://raw.githubusercontent.com/username/repo/main/public/screenshot-2.png) |
+| ![Dashboard](https://raw.githubusercontent.com/ZahfuWae/aura-ai-dashboard/main/public/dashboard-preview.png) | ![Modal](https://raw.githubusercontent.com/ZahfuWae/aura-ai-dashboard/main/public/modal-preview.png) |
 
 ---
 
@@ -64,8 +64,8 @@ Aura AI is a professional dashboard concept designed to showcase modern web deve
 
 ## 👤 Author
 
-**[Your Name]**
-- GitHub: [@yourusername](https://github.com/yourusername)
+**ZahfuWae**
+- GitHub: [@ZahfuWae](https://github.com/ZahfuWae)
 - LinkedIn: [Your Profile](https://linkedin.com/in/yourprofile)
 
 ---
